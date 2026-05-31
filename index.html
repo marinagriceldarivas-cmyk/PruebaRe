@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alojamientos en El Salvador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Alojamientos SV</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#formulario">Reservar</a></li>
+    </ul>
+    <div class="hamburger">☰</div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <h1>Descubre El Salvador</h1>
+    <p>Cabañas, hoteles, hostales y glamping</p>
+    <a href="#formulario" class="cta">Reserva ahora</a>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>Ofrecemos experiencias únicas de hospedaje en El Salvador, con opciones para todos los gustos y presupuestos.</p>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="grid">
+      <div class="card">🏡 Cabañas - Desde $50/noche</div>
+      <div class="card">🏨 Hoteles - Desde $80/noche</div>
+      <div class="card">🛏️ Hostales - Desde $20/noche</div>
+      <div class="card">⛺ Glamping - Desde $60/noche</div>
+    </div>
+  </section>
+
+  <!-- Formulario -->
+  <section id="formulario">
+    <h2>Reservación</h2>
+    <form id="reservaForm">
+      <input type="text" id="nombre" placeholder="Nombre completo" required>
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <select id="tipo">
+        <option value="">Seleccione alojamiento</option>
+        <option value="cabaña">Cabaña</option>
+        <option value="hotel">Hotel</option>
+        <option value="hostal">Hostal</option>
+        <option value="glamping">Glamping</option>
+      </select>
+      <input type="date" id="fecha" required>
+      <button type="submit">Reservar</button>
+    </form>
+    <p id="mensaje"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Alojamientos SV | Síguenos en redes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
